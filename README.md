@@ -371,6 +371,13 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
+---
+
+<div align="center">
+
+**Developed by:** Altarek Mohamed Alsaied Twfiek &nbsp;|&nbsp; 📞 +201061258009 &nbsp;|&nbsp; 📅 March 2026
+
+</div>
 
 ---
 
